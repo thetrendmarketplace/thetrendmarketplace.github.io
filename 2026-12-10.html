@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Archive: the trending Amazon products we tracked on December 10, 2026, including Vaseline Lip Therapy Cutie Jar 7g Shortbread. Updated daily.">
+    <meta property="og:title" content="Trending Amazon Products — December 10, 2026 | The Trend Marketplace">
+    <meta property="og:description" content="Archive: the trending Amazon products we tracked on December 10, 2026, including Vaseline Lip Therapy Cutie Jar 7g Shortbread. Updated daily.">
+    <link rel="canonical" href="https://thetrendmarketplace.com/2026-12-10.html">
+    <meta name="robots" content="noindex,follow">
+    <title>Trending Amazon Products — December 10, 2026 | The Trend Marketplace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      /* ===== Design tokens — clean modern ===== */
+      :root{
+        --bg:#f6f7f9; --surface:#ffffff; --ink:#0b1220; --muted:#5b6573;
+        --line:#e7eaee; --accent:#4f46e5; --accent-ink:#ffffff;
+        --ca:#d8232a; --us:#1f48b3; --heat:#ef6c2e;
+        --radius:18px; --radius-sm:12px; --shadow:0 1px 2px rgba(11,18,32,.04),0 8px 24px rgba(11,18,32,.06);
+        --shadow-hover:0 2px 4px rgba(11,18,32,.06),0 16px 40px rgba(11,18,32,.10);
+        --maxw:1180px;
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      body{
+        margin:0; background:var(--bg); color:var(--ink);
+        font-family:"Inter",system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+        -webkit-font-smoothing:antialiased; line-height:1.5;
+      }
+      a{color:inherit;text-decoration:none}
+      .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+
+      /* ===== Sticky header ===== */
+      header.site{position:sticky;top:0;z-index:40;background:rgba(246,247,249,.82);
+        backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line)}
+      .site .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+      .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:1.05rem}
+      .logo .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(79,70,229,.15)}
+      .nav-flags{font-size:.82rem;color:var(--muted);font-weight:600}
+
+      /* ===== Hero ===== */
+      .hero{padding:54px 0 26px;text-align:center}
+      .eyebrow{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.14em;
+        text-transform:uppercase;color:var(--accent);background:rgba(79,70,229,.08);
+        padding:6px 12px;border-radius:999px;margin-bottom:18px}
+      .hero h1{font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.05;letter-spacing:-.03em;
+        font-weight:800;margin:0 0 14px}
+      .hero p{max-width:620px;margin:0 auto;color:var(--muted);font-size:1.05rem}
+      .update-label{margin-top:16px;font-size:.85rem;color:var(--muted);font-weight:600}
+      .archive-badge{display:inline-block;margin-top:16px;font-size:.78rem;font-weight:700;
+        letter-spacing:.04em;color:var(--muted);background:#eef1f5;border:1px solid var(--line);
+        padding:6px 14px;border-radius:999px}
+
+      /* ===== Stats bar ===== */
+      .stats-bar{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:30px 0 8px}
+      .stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);
+        padding:16px 26px;text-align:center;min-width:140px;box-shadow:var(--shadow)}
+      .stat-num{font-size:1.5rem;font-weight:800;letter-spacing:-.02em}
+      .stat-label{font-size:.78rem;color:var(--muted);font-weight:600;margin-top:2px}
+
+      /* ===== Layout w/ sidebar (grid only when a sidebar is injected) ===== */
+      .page-layout{padding:30px 0 60px}
+      .section-label{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+        color:var(--muted);margin:0 0 18px}
+
+      /* ===== Product grid ===== */
+      .products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:20px}
+      .product-card{position:relative;background:var(--surface);border:1px solid var(--line);
+        border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+        display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+      .product-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+      .card-rank{position:absolute;top:12px;left:12px;z-index:2;background:var(--ink);color:#fff;
+        font-weight:700;font-size:.8rem;padding:4px 10px;border-radius:999px}
+      .card-image{aspect-ratio:1/1;background:#eef1f5;display:flex;align-items:center;justify-content:center;overflow:hidden}
+      .card-image img{width:100%;height:100%;object-fit:cover}
+      .card-image-fallback{font-size:3rem}
+      .card-body{padding:16px 16px 6px;flex:1}
+      .card-meta{display:flex;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+      .card-category{font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+        color:var(--muted);background:#f1f3f6;padding:4px 9px;border-radius:6px}
+      .card-heat{font-size:.7rem;font-weight:700;color:var(--heat);background:rgba(239,108,46,.1);
+        padding:4px 9px;border-radius:6px}
+      .card-heat.hot{color:#fff;background:var(--heat)}
+      .card-title{font-size:1rem;font-weight:700;line-height:1.3;letter-spacing:-.01em;margin:0 0 12px}
+      .card-sources{display:flex;flex-wrap:wrap;gap:6px}
+      .source-tag{font-size:.68rem;color:var(--muted);border:1px solid var(--line);
+        padding:3px 8px;border-radius:6px}
+      .card-actions{padding:12px 16px 16px;display:flex;flex-direction:column;gap:8px}
+      .shop-btn{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;
+        font-size:.9rem;padding:11px 14px;border-radius:10px;transition:filter .15s ease,transform .1s ease}
+      .shop-btn:hover{filter:brightness(.96)}
+      .shop-btn:active{transform:scale(.985)}
+      .shop-btn-ca{background:var(--ca);color:#fff}
+      .shop-btn-us{background:transparent;color:var(--us);border:1.5px solid var(--us)}
+      .btn-arrow{transition:transform .15s ease}
+      .shop-btn:hover .btn-arrow{transform:translateX(3px)}
+
+      /* ===== Archive sidebar — styles target archive.py's class names (markup contract) ===== */
+      .archive-sidebar{margin-top:30px}
+      .archive-nav{background:var(--surface);border:1px solid var(--line);
+        border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+      .archive-nav-summary{cursor:pointer;list-style:none;padding:15px 18px;font-weight:700;
+        font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
+        display:flex;align-items:center;justify-content:space-between;user-select:none}
+      .archive-nav-summary::-webkit-details-marker{display:none}
+      .archive-nav-summary::after{content:"›";transform:rotate(90deg);color:var(--muted);transition:transform .2s}
+      .archive-nav[open] .archive-nav-summary::after{transform:rotate(-90deg)}
+      .archive-nav-list{padding:6px 10px 12px;max-height:62vh;overflow-y:auto}
+      .archive-nav-list a{display:flex;align-items:center;justify-content:space-between;gap:8px;
+        padding:9px 12px;border-radius:8px;font-size:.86rem;color:var(--muted);font-weight:500}
+      .archive-nav-list a:hover{background:#f1f3f6;color:var(--ink)}
+      .archive-nav-list a.archive-active{color:var(--accent);font-weight:700;background:rgba(79,70,229,.07)}
+      .archive-date-label{font-size:.86rem}
+      .archive-date-count{font-size:.72rem;color:var(--muted);background:#f1f3f6;
+        padding:2px 8px;border-radius:999px;flex-shrink:0}
+      .archive-nav-list a.archive-active .archive-date-count{background:rgba(79,70,229,.12);color:var(--accent)}
+
+      /* ===== Footer ===== */
+      footer.site{border-top:1px solid var(--line);background:var(--surface);padding:38px 0}
+      .social-links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
+      .social-link{font-size:.85rem;font-weight:600;color:var(--muted);border:1px solid var(--line);
+        padding:8px 16px;border-radius:999px}
+      .social-link:hover{color:var(--ink);border-color:var(--ink)}
+      .brand-name{text-align:center;font-weight:800;letter-spacing:-.02em;margin:0 0 6px}
+      .footer-note{text-align:center;color:var(--muted);font-size:.78rem;max-width:680px;margin:0 auto;line-height:1.6}
+      .footer-note a{color:var(--accent);font-weight:600}
+      .disclosure{text-align:center;color:var(--muted);font-size:.74rem;margin-top:14px;
+        max-width:680px;margin-left:auto;margin-right:auto;line-height:1.6}
+
+      /* ===== Responsive ===== */
+      @media (min-width:900px){
+        .page-layout.has-sidebar{display:grid;grid-template-columns:1fr 260px;gap:34px;align-items:start}
+        .has-sidebar .archive-sidebar{margin-top:0;position:sticky;top:84px}
+      }
+      @media (max-width:899px){
+        .products-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+      }
+    </style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="dot"></span> The Trend Marketplace</a>
+    <span class="nav-flags">🇨🇦 Canada · 🇺🇸 United States</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <span class="eyebrow">Updated Daily · Curated by AI</span>
+    <h1>Today's hottest products on Amazon</h1>
+    <p>A fresh, hand-curated drop of trending products every single day — with one tap to shop in 🇨🇦 Canada or 🇺🇸 the United States.</p>
+    <p class="archive-badge">Archive — December 10, 2026</p>
+  </section>
+
+  <section class="stats-bar">
+    <div class="stat"><div class="stat-num">20</div><div class="stat-label">Products Today</div></div>
+    <div class="stat"><div class="stat-num">🇨🇦 🇺🇸</div><div class="stat-label">Amazon CA &amp; US</div></div>
+    <div class="stat"><div class="stat-num">Daily</div><div class="stat-label">Auto-Updated</div></div>
+  </section>
+
+  <div class="page-layout has-sidebar">
+    <div>
+      <div class="section-label">Today's Trending Products</div>
+      <div class="products-grid">
+        
+        <article class="product-card" id="p-vaseline-lip-therapy-cutie-jar-7g-shortbread">
+            <div class="card-rank">#1</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/30374592/pexels-photo-30374592.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="Vaseline Lip Therapy Cutie Jar 7g Shortbread"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Health & Beauty</span>
+                    <span class="card-heat">⚡ Trending</span>
+                </div>
+                <h2 class="card-title">Vaseline Lip Therapy Cutie Jar 7g Shortbread</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B0HN99PD7K?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B0HN99PD7K?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-grace-stella-lip-balm-butter-vanilla-ice-cream-15-ml-0-5-fl-oz-hydrating-lip-glo">
+            <div class="card-rank">#2</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/11169880/pexels-photo-11169880.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="grace & stella Lip Balm Butter (Vanilla Ice Cream) - 15 ml/0.5 fl oz | Hydrating Lip Gloss for Soft Lips - With Shea Butter & Coconut Oil - Vegan, Cruelty-Free Lip Gloss for Women"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Health & Beauty</span>
+                    <span class="card-heat">⚡ Trending</span>
+                </div>
+                <h2 class="card-title">grace & stella Lip Balm Butter (Vanilla Ice Cream) - 15 ml/0.5 fl oz | Hydrating Lip Gloss for Soft Lips - With Shea Butter & Coconut Oil - Vegan, Cruelty-Free Lip Gloss for Women</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B0FB9DNJ9T?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B0FB9DNJ9T?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-botanic-hearth-rosemary-hair-oil-for-hair-scalp-6-7-fl-oz-lightweight-hair-oil-f">
+            <div class="card-rank">#3</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/28994390/pexels-photo-28994390.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="Botanic Hearth Rosemary Hair Oil for Hair & Scalp, 6.7 Fl Oz | Lightweight Hair Oil for Daily Hair Care, Suitable for All Hair Types"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Health & Beauty</span>
+                    <span class="card-heat">⚡ Trending</span>
+                </div>
+                <h2 class="card-title">Botanic Hearth Rosemary Hair Oil for Hair & Scalp, 6.7 Fl Oz | Lightweight Hair Oil for Daily Hair Care, Suitable for All Hair Types</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B0C6XJMSGP?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B0C6XJMSGP?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-40000pcs-40-colors-resin-jelly-rhinestones-bedazzling-kit-3mm-flatback-rhineston">
+            <div class="card-rank">#4</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/11540032/pexels-photo-11540032.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="40000Pcs 40 Colors Resin Jelly Rhinestones Bedazzling Kit, 3mm Flatback Rhinestone Gems Set with 3Pcs B7000 Glue, Multi‑Color Rhinestones for Clothing, Diamond Art, Nails, DIY Craft Decorations"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Kitchen</span>
+                    <span class="card-heat">⚡ Trending</span>
+                </div>
+                <h2 class="card-title">40000Pcs 40 Colors Resin Jelly Rhinestones Bedazzling Kit, 3mm Flatback Rhinestone Gems Set with 3Pcs B7000 Glue, Multi‑Color Rhinestones for Clothing, Diamond Art, Nails, DIY Craft Decorations</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B0GSDGYCYG?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B0GSDGYCYG?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-aura-carver-mat-wifi-digital-picture-frame-10-1-add-photos-with-aura-app-free-un">
+            <div class="card-rank">#5</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/24862696/pexels-photo-24862696.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="Aura Carver Mat WiFi Digital Picture Frame, 10.1”, Add Photos with Aura App, Free Unlimited Storage - Easy to Use - Plays Videos - The Best Digital Photo Frame - Gravel with White Mat"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Electronics</span>
+                    <span class="card-heat">⚡ Trending</span>
+                </div>
+                <h2 class="card-title">Aura Carver Mat WiFi Digital Picture Frame, 10.1”, Add Photos with Aura App, Free Unlimited Storage - Easy to Use - Plays Videos - The Best Digital Photo Frame - Gravel with White Mat</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B09X2CL5HG?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B09X2CL5HG?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-tosy-flying-disc-36-multicolor-rgb-or-12-single-color-leds-extremely-bright-smar">
+            <div class="card-rank">#6</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/11998664/pexels-photo-11998664.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="TOSY Flying Disc - 36 Multicolor RGB or 12 Single-Color LEDs, Extremely Bright, Smart Modes, Christmas & Birthday Gift for Teens/Kids/Adults, Auto Light Up, Rechargeable, Waterproof, 175g"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Sports & Outdoors</span>
+                    <span class="card-heat">⚡ Trending</span>
+                </div>
+                <h2 class="card-title">TOSY Flying Disc - 36 Multicolor RGB or 12 Single-Color LEDs, Extremely Bright, Smart Modes, Christmas & Birthday Gift for Teens/Kids/Adults, Auto Light Up, Rechargeable, Waterproof, 175g</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B0C3ZTKRGX?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B0C3ZTKRGX?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-boxie-premium-unscented-clumping-cat-litter-30-day-odour-control-16-lb-up-to-a-1">
+            <div class="card-rank">#7</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/13705506/pexels-photo-13705506.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="Boxie Premium Unscented Clumping Cat Litter 30 Day Odour Control 16 lb | Up to a 1-month supply for one cat with daily scooping, helps keep litter-box odors out of your home"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Pet Supplies</span>
+                    <span class="card-heat">⚡ Trending</span>
+                </div>
+                <h2 class="card-title">Boxie Premium Unscented Clumping Cat Litter 30 Day Odour Control 16 lb | Up to a 1-month supply for one cat with daily scooping, helps keep litter-box odors out of your home</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B0HGG62WMW?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B0HGG62WMW?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-eos-shea-better-24h-moisture-body-lotion-vanilla-cashmere-473-ml">
+            <div class="card-rank">#8</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/4735913/pexels-photo-4735913.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="eos Shea Better 24H Moisture Body Lotion, Vanilla Cashmere, 473 ml"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Health & Beauty</span>
+                    <span class="card-heat">⚡ Trending</span>
+                </div>
+                <h2 class="card-title">eos Shea Better 24H Moisture Body Lotion, Vanilla Cashmere, 473 ml</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B0DQ94DT75?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B0DQ94DT75?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-boxbollen-boxing-reflex-ball-celebrity-endorsed-home-workout-game-app-connected-">
+            <div class="card-rank">#9</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/41393764/pexels-photo-41393764.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="Boxbollen® Boxing Reflex Ball - Celebrity-Endorsed Home Workout Game - App-Connected Punch Counter - Hand Eye Coordination Training Ball for Boxers, All Ages - Stocking Stuffer"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Sports & Outdoors</span>
+                    <span class="card-heat hot">🔥 Hot</span>
+                </div>
+                <h2 class="card-title">Boxbollen® Boxing Reflex Ball - Celebrity-Endorsed Home Workout Game - App-Connected Punch Counter - Hand Eye Coordination Training Ball for Boxers, All Ages - Stocking Stuffer</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B0BZ8MB4KM?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B0BZ8MB4KM?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-lanlelin-headlamp-rechargeable-super-bright-high-lumen-headlamp-flashlight-5-mod">
+            <div class="card-rank">#10</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/15977285/pexels-photo-15977285.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="Lanlelin Headlamp Rechargeable, Super Bright High Lumen Headlamp Flashlight | 5 Mode 1200mAh Head Lamp, 230° Wide Beam Lampe Frontale, 0.14lb Lightweight Waterproof Headlight for Camping,Running,Fishing"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Sports & Outdoors</span>
+                    <span class="card-heat hot">🔥 Hot</span>
+                </div>
+                <h2 class="card-title">Lanlelin Headlamp Rechargeable, Super Bright High Lumen Headlamp Flashlight | 5 Mode 1200mAh Head Lamp, 230° Wide Beam Lampe Frontale, 0.14lb Lightweight Waterproof Headlight for Camping,Running,Fishing</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B09T8W1W71?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B09T8W1W71?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-maybelline-new-york-lash-sensational-sky-high-washable-eyelash-mascara-makeup-vo">
+            <div class="card-rank">#11</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/7712438/pexels-photo-7712438.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="Maybelline New York Lash Sensational Sky High Washable Eyelash Mascara Makeup, Volumizing, Lengthening, Defining, Curling, Multiplying, Buildable Formula, Very Black, 7.2 ml"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Health & Beauty</span>
+                    <span class="card-heat hot">🔥 Hot</span>
+                </div>
+                <h2 class="card-title">Maybelline New York Lash Sensational Sky High Washable Eyelash Mascara Makeup, Volumizing, Lengthening, Defining, Curling, Multiplying, Buildable Formula, Very Black, 7.2 ml</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B08H4FSGDW?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B08H4FSGDW?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-okayfox-compact-walking-pad-treadmill-with-handle-bar-for-home-small-0-6-7-6mph-">
+            <div class="card-rank">#12</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/31012865/pexels-photo-31012865.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="OKAYFOX Compact Walking Pad Treadmill with Handle Bar for Home Small | 0.6-7.6MPH Under Desk Walking Pad Treadmill with Handles, 3.0 Portable Electric Treadmills for Home Exercising, 350LBS"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Sports & Outdoors</span>
+                    <span class="card-heat hot">🔥 Hot</span>
+                </div>
+                <h2 class="card-title">OKAYFOX Compact Walking Pad Treadmill with Handle Bar for Home Small | 0.6-7.6MPH Under Desk Walking Pad Treadmill with Handles, 3.0 Portable Electric Treadmills for Home Exercising, 350LBS</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B0GSR8KGV8?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B0GSR8KGV8?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-purina-pro-plan-veterinary-supplements-fortiflora-powdered-dog-probiotics-30-g-s">
+            <div class="card-rank">#13</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/18764141/pexels-photo-18764141.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="Purina Pro Plan Veterinary Supplements Fortiflora Powdered Dog Probiotics - 30 g sachets (Pack of 30)"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Pet Supplies</span>
+                    <span class="card-heat hot">🔥 Hot</span>
+                </div>
+                <h2 class="card-title">Purina Pro Plan Veterinary Supplements Fortiflora Powdered Dog Probiotics - 30 g sachets (Pack of 30)</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B09BDDNCFH?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B09BDDNCFH?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-e-l-f-squeeze-me-more-lip-balm-duo-cherry-bubblegum-moisturizing-balm-for-a-shee">
+            <div class="card-rank">#14</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/36517583/pexels-photo-36517583.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="e.l.f. Squeeze Me More Lip Balm Duo, Cherry/Bubblegum | Moisturizing Balm For A Sheer Tint Of Color, Made With Hyaluronic Acid, Vegan & Cruelty-Free, Cherry & Bubblegum"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Health & Beauty</span>
+                    <span class="card-heat hot">🔥 Hot</span>
+                </div>
+                <h2 class="card-title">e.l.f. Squeeze Me More Lip Balm Duo, Cherry/Bubblegum | Moisturizing Balm For A Sheer Tint Of Color, Made With Hyaluronic Acid, Vegan & Cruelty-Free, Cherry & Bubblegum</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B0FPMGZ18H?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B0FPMGZ18H?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-temptations-mix-ups-cat-treats-catnip-chicken-catnip-cheddar-flavour-454g-tub">
+            <div class="card-rank">#15</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/5201246/pexels-photo-5201246.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="Temptations Mix-Ups Cat Treats, Catnip (Chicken, Catnip & Cheddar Flavour), 454g Tub"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Pet Supplies</span>
+                    <span class="card-heat hot">🔥 Hot</span>
+                </div>
+                <h2 class="card-title">Temptations Mix-Ups Cat Treats, Catnip (Chicken, Catnip & Cheddar Flavour), 454g Tub</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B07CSXPJ65?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B07CSXPJ65?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-arm-hammer-platinum-clumping-cat-litter-clump-seal-multi-cat-8-16-kg-complete-od">
+            <div class="card-rank">#16</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/37606315/pexels-photo-37606315.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="Arm & Hammer Platinum Clumping Cat Litter, Clump & Seal, Multi-Cat, 8.16 kg | Complete Odour Sealing with 14 Days of Odour Control, Hard Clumping Clay, 99.99% Dust Free"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Pet Supplies</span>
+                    <span class="card-heat hot">🔥 Hot</span>
+                </div>
+                <h2 class="card-title">Arm & Hammer Platinum Clumping Cat Litter, Clump & Seal, Multi-Cat, 8.16 kg | Complete Odour Sealing with 14 Days of Odour Control, Hard Clumping Clay, 99.99% Dust Free</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B09P32SSRL?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B09P32SSRL?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-crest-3d-whitestrips-vivid-white-at-home-teeth-whitening-kit-10-treatments-6-lev">
+            <div class="card-rank">#17</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/15499663/pexels-photo-15499663.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="Crest 3D Whitestrips Vivid White At-home Teeth Whitening Kit, 10 Treatments, 6 Levels Whiter"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Health & Beauty</span>
+                    <span class="card-heat hot">🔥 Hot</span>
+                </div>
+                <h2 class="card-title">Crest 3D Whitestrips Vivid White At-home Teeth Whitening Kit, 10 Treatments, 6 Levels Whiter</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B01MRX9US8?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B01MRX9US8?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-upsimples-11x14-picture-frame-black-1-pack-mutiple-size-options-lightweight-wall">
+            <div class="card-rank">#18</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/383568/pexels-photo-383568.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="upsimples 11x14 Picture Frame,Black,1 Pack | Mutiple Size Options,Lightweight,Wall or Tabletop,Great for Birthdays,Holidays,Thanksgiving,Christmas,Graduation"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Kitchen</span>
+                    <span class="card-heat hot">🔥 Hot</span>
+                </div>
+                <h2 class="card-title">upsimples 11x14 Picture Frame,Black,1 Pack | Mutiple Size Options,Lightweight,Wall or Tabletop,Great for Birthdays,Holidays,Thanksgiving,Christmas,Graduation</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B0BQR2BQYZ?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B0BQR2BQYZ?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-crock-pot-electric-lunch-box-portable-food-warmer-for-on-the-go-20-ounce-591-ml-">
+            <div class="card-rank">#19</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/2451305/pexels-photo-2451305.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="Crock-Pot Electric Lunch Box, Portable Food Warmer for On-the-Go, 20-Ounce (591 mL), Moonshine Green"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Kitchen</span>
+                    <span class="card-heat">⚡ Trending</span>
+                </div>
+                <h2 class="card-title">Crock-Pot Electric Lunch Box, Portable Food Warmer for On-the-Go, 20-Ounce (591 mL), Moonshine Green</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B0C9PZQZYM?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B0C9PZQZYM?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+        <article class="product-card" id="p-tidy-cats-24-7-performance-cat-litter-lightweight-multi-cat-5-44-kg-box-kitty-li">
+            <div class="card-rank">#20</div>
+            <div class="card-image"><img src="https://images.pexels.com/photos/15089580/pexels-photo-15089580.jpeg?auto=compress&cs=tinysrgb&h=350" loading="lazy" alt="Tidy Cats 24/7 Performance Cat Litter, LightWeight Multi-Cat - 5.44 kg Box | Kitty litter with 24/7 odour control, prevents ammonia for 21 days, clumping litter, 99.9% dust free, easy to carry & pour"></div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="card-category">Pet Supplies</span>
+                    <span class="card-heat">⚡ Trending</span>
+                </div>
+                <h2 class="card-title">Tidy Cats 24/7 Performance Cat Litter, LightWeight Multi-Cat - 5.44 kg Box | Kitty litter with 24/7 odour control, prevents ammonia for 21 days, clumping litter, 99.9% dust free, easy to carry & pour</h2>
+                <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
+            </div>
+            <div class="card-actions">
+                <a href="https://www.amazon.ca/dp/B07WYHG3B8?tag=thetrendmar00-20" class="shop-btn shop-btn-ca" target="_blank" rel="noopener nofollow sponsored">🇨🇦 Shop on Amazon.ca <span class="btn-arrow">→</span></a>
+                <a href="https://www.amazon.com/dp/B07WYHG3B8?tag=thetrendmar0c-20" class="shop-btn shop-btn-us" target="_blank" rel="noopener nofollow sponsored">🇺🇸 Shop on Amazon.com <span class="btn-arrow">→</span></a>
+            </div>
+        </article>
+      </div>
+    </div>
+    <aside class="archive-sidebar" id="archive-sidebar" data-current-date="2026-12-10">
+    <details class="archive-nav" id="archiveNav" open>
+      <summary class="archive-nav-summary">Past 30 Days</summary>
+      <div class="archive-nav-list">
+        <a href="index.html" class="archive-active"><span class="archive-date-label">Dec 10, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-12-09.html"><span class="archive-date-label">Dec 09, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-12-08.html"><span class="archive-date-label">Dec 08, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-12-07.html"><span class="archive-date-label">Dec 07, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-12-06.html"><span class="archive-date-label">Dec 06, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-12-05.html"><span class="archive-date-label">Dec 05, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-12-04.html"><span class="archive-date-label">Dec 04, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-12-03.html"><span class="archive-date-label">Dec 03, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-12-02.html"><span class="archive-date-label">Dec 02, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-12-01.html"><span class="archive-date-label">Dec 01, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-30.html"><span class="archive-date-label">Nov 30, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-29.html"><span class="archive-date-label">Nov 29, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-28.html"><span class="archive-date-label">Nov 28, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-27.html"><span class="archive-date-label">Nov 27, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-26.html"><span class="archive-date-label">Nov 26, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-25.html"><span class="archive-date-label">Nov 25, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-24.html"><span class="archive-date-label">Nov 24, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-23.html"><span class="archive-date-label">Nov 23, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-22.html"><span class="archive-date-label">Nov 22, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-21.html"><span class="archive-date-label">Nov 21, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-20.html"><span class="archive-date-label">Nov 20, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-19.html"><span class="archive-date-label">Nov 19, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-18.html"><span class="archive-date-label">Nov 18, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-17.html"><span class="archive-date-label">Nov 17, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-16.html"><span class="archive-date-label">Nov 16, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-15.html"><span class="archive-date-label">Nov 15, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-14.html"><span class="archive-date-label">Nov 14, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-13.html"><span class="archive-date-label">Nov 13, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-12.html"><span class="archive-date-label">Nov 12, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-11.html"><span class="archive-date-label">Nov 11, 2026</span><span class="archive-date-count">20</span></a>
+        <a href="2026-11-10.html"><span class="archive-date-label">Nov 10, 2026</span><span class="archive-date-count">20</span></a>
+      </div>
+    </details>
+  </aside>
+  </div>
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Trending Products — December 10, 2026", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Vaseline Lip Therapy Cutie Jar 7g Shortbread", "url": "https://www.amazon.ca/dp/B0HN99PD7K?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/30374592/pexels-photo-30374592.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 2, "name": "grace & stella Lip Balm Butter (Vanilla Ice Cream) - 15 ml/0.5 fl oz | Hydrating Lip Gloss for Soft Lips - With Shea Butter & Coconut Oil - Vegan, Cruelty-Free Lip Gloss for Women", "url": "https://www.amazon.ca/dp/B0FB9DNJ9T?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/11169880/pexels-photo-11169880.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 3, "name": "Botanic Hearth Rosemary Hair Oil for Hair & Scalp, 6.7 Fl Oz | Lightweight Hair Oil for Daily Hair Care, Suitable for All Hair Types", "url": "https://www.amazon.ca/dp/B0C6XJMSGP?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/28994390/pexels-photo-28994390.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 4, "name": "40000Pcs 40 Colors Resin Jelly Rhinestones Bedazzling Kit, 3mm Flatback Rhinestone Gems Set with 3Pcs B7000 Glue, Multi‑Color Rhinestones for Clothing, Diamond Art, Nails, DIY Craft Decorations", "url": "https://www.amazon.ca/dp/B0GSDGYCYG?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/11540032/pexels-photo-11540032.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 5, "name": "Aura Carver Mat WiFi Digital Picture Frame, 10.1”, Add Photos with Aura App, Free Unlimited Storage - Easy to Use - Plays Videos - The Best Digital Photo Frame - Gravel with White Mat", "url": "https://www.amazon.ca/dp/B09X2CL5HG?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/24862696/pexels-photo-24862696.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 6, "name": "TOSY Flying Disc - 36 Multicolor RGB or 12 Single-Color LEDs, Extremely Bright, Smart Modes, Christmas & Birthday Gift for Teens/Kids/Adults, Auto Light Up, Rechargeable, Waterproof, 175g", "url": "https://www.amazon.ca/dp/B0C3ZTKRGX?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/11998664/pexels-photo-11998664.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 7, "name": "Boxie Premium Unscented Clumping Cat Litter 30 Day Odour Control 16 lb | Up to a 1-month supply for one cat with daily scooping, helps keep litter-box odors out of your home", "url": "https://www.amazon.ca/dp/B0HGG62WMW?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/13705506/pexels-photo-13705506.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 8, "name": "eos Shea Better 24H Moisture Body Lotion, Vanilla Cashmere, 473 ml", "url": "https://www.amazon.ca/dp/B0DQ94DT75?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/4735913/pexels-photo-4735913.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 9, "name": "Boxbollen® Boxing Reflex Ball - Celebrity-Endorsed Home Workout Game - App-Connected Punch Counter - Hand Eye Coordination Training Ball for Boxers, All Ages - Stocking Stuffer", "url": "https://www.amazon.ca/dp/B0BZ8MB4KM?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/41393764/pexels-photo-41393764.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 10, "name": "Lanlelin Headlamp Rechargeable, Super Bright High Lumen Headlamp Flashlight | 5 Mode 1200mAh Head Lamp, 230° Wide Beam Lampe Frontale, 0.14lb Lightweight Waterproof Headlight for Camping,Running,Fishing", "url": "https://www.amazon.ca/dp/B09T8W1W71?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/15977285/pexels-photo-15977285.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 11, "name": "Maybelline New York Lash Sensational Sky High Washable Eyelash Mascara Makeup, Volumizing, Lengthening, Defining, Curling, Multiplying, Buildable Formula, Very Black, 7.2 ml", "url": "https://www.amazon.ca/dp/B08H4FSGDW?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/7712438/pexels-photo-7712438.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 12, "name": "OKAYFOX Compact Walking Pad Treadmill with Handle Bar for Home Small | 0.6-7.6MPH Under Desk Walking Pad Treadmill with Handles, 3.0 Portable Electric Treadmills for Home Exercising, 350LBS", "url": "https://www.amazon.ca/dp/B0GSR8KGV8?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/31012865/pexels-photo-31012865.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 13, "name": "Purina Pro Plan Veterinary Supplements Fortiflora Powdered Dog Probiotics - 30 g sachets (Pack of 30)", "url": "https://www.amazon.ca/dp/B09BDDNCFH?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/18764141/pexels-photo-18764141.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 14, "name": "e.l.f. Squeeze Me More Lip Balm Duo, Cherry/Bubblegum | Moisturizing Balm For A Sheer Tint Of Color, Made With Hyaluronic Acid, Vegan & Cruelty-Free, Cherry & Bubblegum", "url": "https://www.amazon.ca/dp/B0FPMGZ18H?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/36517583/pexels-photo-36517583.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 15, "name": "Temptations Mix-Ups Cat Treats, Catnip (Chicken, Catnip & Cheddar Flavour), 454g Tub", "url": "https://www.amazon.ca/dp/B07CSXPJ65?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/5201246/pexels-photo-5201246.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 16, "name": "Arm & Hammer Platinum Clumping Cat Litter, Clump & Seal, Multi-Cat, 8.16 kg | Complete Odour Sealing with 14 Days of Odour Control, Hard Clumping Clay, 99.99% Dust Free", "url": "https://www.amazon.ca/dp/B09P32SSRL?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/37606315/pexels-photo-37606315.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 17, "name": "Crest 3D Whitestrips Vivid White At-home Teeth Whitening Kit, 10 Treatments, 6 Levels Whiter", "url": "https://www.amazon.ca/dp/B01MRX9US8?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/15499663/pexels-photo-15499663.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 18, "name": "upsimples 11x14 Picture Frame,Black,1 Pack | Mutiple Size Options,Lightweight,Wall or Tabletop,Great for Birthdays,Holidays,Thanksgiving,Christmas,Graduation", "url": "https://www.amazon.ca/dp/B0BQR2BQYZ?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/383568/pexels-photo-383568.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 19, "name": "Crock-Pot Electric Lunch Box, Portable Food Warmer for On-the-Go, 20-Ounce (591 mL), Moonshine Green", "url": "https://www.amazon.ca/dp/B0C9PZQZYM?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/2451305/pexels-photo-2451305.jpeg?auto=compress&cs=tinysrgb&h=350"}, {"@type": "ListItem", "position": 20, "name": "Tidy Cats 24/7 Performance Cat Litter, LightWeight Multi-Cat - 5.44 kg Box | Kitty litter with 24/7 odour control, prevents ammonia for 21 days, clumping litter, 99.9% dust free, easy to carry & pour", "url": "https://www.amazon.ca/dp/B07WYHG3B8?tag=thetrendmar00-20", "image": "https://images.pexels.com/photos/15089580/pexels-photo-15089580.jpeg?auto=compress&cs=tinysrgb&h=350"}]}</script>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="social-links">
+      <a href="https://tiktok.com/@TheTrendMarketplace" class="social-link" target="_blank" rel="noopener">TikTok</a><a href="https://instagram.com/thetrendmarketplacehq" class="social-link" target="_blank" rel="noopener">Instagram</a><a href="https://youtube.com/@TheTrendMarketplace" class="social-link" target="_blank" rel="noopener">YouTube</a><a href="https://pinterest.com/thetrendmarketplacehq" class="social-link" target="_blank" rel="noopener">Pinterest</a><a href="https://facebook.com/thetrendmarketplacehq" class="social-link" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <p class="brand-name">The Trend Marketplace</p>
+    <p class="footer-note">
+      As an Amazon Associate, The Trend Marketplace earns from qualifying purchases.
+      Links are affiliate links — shopping through them supports this channel at no extra cost to you.
+      <br>
+      Photos via <a href="https://pexels.com" target="_blank" rel="noopener">Pexels</a>
+      &nbsp;·&nbsp; <a href="https://linktr.ee/thetrendmarketplace" target="_blank">All Links</a>
+    </p>
+    <p class="disclosure">
+      Links on this page are affiliate links; we may earn a commission at no extra cost to you. #ad
+    </p>
+  </div>
+</footer>
+
+<!-- Dynamic archive re-render: rebuilds the sidebar list from the JSON manifest at
+     runtime. archive.py trims this script to a mobile-collapse stub on prior dated
+     pages, so keep its shape (IIFE form, manifest fetch) intact. -->
+<script>
+  (function () {
+    var aside = document.querySelector('.archive-sidebar');
+    if (!aside) return;
+    var current = aside.getAttribute('data-current-date') || '';
+    fetch('archive.json')
+      .then(function (r) { return r.json(); })
+      .then(function (manifest) {
+        var nav = document.getElementById('archiveNav');
+        if (!nav || !Array.isArray(manifest) || !manifest.length) return;
+        var list = nav.querySelector('.archive-nav-list');
+        if (!list) return;
+        var mon = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+        var recent = manifest[0].date;
+        list.innerHTML = manifest.map(function (e) {
+          var parts = (e.date || '').split('-');
+          var label = (parts.length === 3)
+            ? mon[parseInt(parts[1], 10) - 1] + ' ' + parts[2] + ', ' + parts[0]
+            : e.date;
+          var href = (e.date === recent) ? 'index.html' : (e.url || (e.date + '.html'));
+          var active = (e.date === current) ? ' class="archive-active"' : '';
+          var count = e.product_count || 0;
+          return '<a href="' + href + '"' + active + '>'
+               + '<span class="archive-date-label">' + label + '</span>'
+               + '<span class="archive-date-count">' + count + '</span></a>';
+        }).join('\n');
+        if (window.innerWidth < 900) nav.removeAttribute('open');
+      })
+      .catch(function () { /* keep baked-in fallback list */ });
+  })();
+</script>
+
+
+<script>
+(function () {
+  var LOG_URL = 'https://ttm-clicks.trendmarketplace.workers.dev';
+  if (!LOG_URL || navigator.webdriver) return;
+  document.addEventListener('click', function (ev) {
+    var t = ev.target;
+    if (!t || !t.closest) return;
+    var a = t.closest('a.shop-btn');
+    if (!a) return;
+    var card = a.closest('article[id^="p-"]');
+    if (!card) return;
+    try {
+      navigator.sendBeacon(LOG_URL + '/c', JSON.stringify({
+        id: card.id.slice(2),
+        cc: a.classList.contains('shop-btn-ca') ? 'CA' : 'US'
+      }));
+    } catch (e) { /* never block the click */ }
+  }, true);
+})();
+</script>
+</body>
+</html>
