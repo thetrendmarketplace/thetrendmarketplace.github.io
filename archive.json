@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-28",
+    "url": "2026-12-28.html",
+    "product_count": 20
+  },
+  {
     "date": "2026-12-27",
     "url": "2026-12-27.html",
     "product_count": 20
@@ -142,11 +147,6 @@
   {
     "date": "2026-11-28",
     "url": "2026-11-28.html",
-    "product_count": 20
-  },
-  {
-    "date": "2026-11-27",
-    "url": "2026-11-27.html",
     "product_count": 20
   }
 ]
