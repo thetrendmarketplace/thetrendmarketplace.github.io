@@ -75,7 +75,12 @@
         font-weight:700;font-size:.8rem;padding:4px 10px;border-radius:999px}
       .card-image{aspect-ratio:1/1;background:#eef1f5;display:flex;align-items:center;justify-content:center;overflow:hidden}
       .card-image img{width:100%;height:100%;object-fit:cover}
-      .card-image-fallback{font-size:3rem}
+      .card-image-fallback{position:relative;width:100%;height:100%;container-type:inline-size;
+        display:flex;align-items:center;justify-content:center;text-align:center;
+        background:#eef1f5;background:color-mix(in srgb,var(--tile) 10%,#fff)}
+      .tile-brand{max-width:88%;color:var(--tile);font-weight:800;letter-spacing:-.02em;line-height:1.05;
+        font-size:1.6rem;font-size:var(--brand-size)}
+      .tile-emoji{position:absolute;right:14px;bottom:12px;font-size:1.4rem;line-height:1}
       .card-body{padding:16px 16px 6px;flex:1}
       .card-meta{display:flex;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap}
       .card-category{font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
@@ -170,13 +175,13 @@
         
         <article class="product-card" id="p-vaseline-lip-therapy-mini-jar-rosy-7g-healing-power-of-vaseline-jelly-with-72-ho">
             <div class="card-rank">#1</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#d8232a;--brand-size:12.8cqw"><span class="tile-brand">VASELINE</span><span class="tile-emoji">💄</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Beauty & Personal Care</span>
                     <span class="card-heat hot">🔥 Hot</span>
                 </div>
-                <h2 class="card-title">Vaseline Lip Therapy Mini Jar Rosy, 7g | Healing power of Vaseline jelly with 72-hours of moisturization. Leaves a sheer pink tint and rosy glow.</h2>
+                <h2 class="card-title">Vaseline Lip Therapy Mini Jar Rosy</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -186,13 +191,13 @@
         </article>
         <article class="product-card" id="p-brita-standard-replacement-filter-reduces-contaminants-while-keeping-healthy-min">
             <div class="card-rank">#2</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#ef6c2e;--brand-size:17.0cqw"><span class="tile-brand">BRITA</span><span class="tile-emoji">🍳</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Home & Kitchen</span>
                     <span class="card-heat">⚡ Trending</span>
                 </div>
-                <h2 class="card-title">Brita Standard Replacement Filter, Reduces Contaminants while keeping healthy minerals, Certified by WQA to reduce Chlorine for improved taste, Made without BPA, Replace after 151 litres, 3 Count</h2>
+                <h2 class="card-title">Brita Standard Replacement Filter</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -202,13 +207,13 @@
         </article>
         <article class="product-card" id="p-pipishell-full-motion-tv-wall-mount-for-26-74-inch-tvs-up-to-99lbs-max-vesa-400x">
             <div class="card-rank">#3</div>
-            <div class="card-image"><div class="card-image-fallback">📱</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#4f46e5;--brand-size:11.4cqw"><span class="tile-brand">PIPISHELL</span><span class="tile-emoji">📱</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Electronics</span>
                     <span class="card-heat">⚡ Trending</span>
                 </div>
-                <h2 class="card-title">Pipishell Full Motion TV Wall Mount for 26-74 inch TVs, up to 99lbs Max VESA 400x400mm, Wall Mount TV Bracket with Articulating Swivel Extension Tilting Leveling for LED LCD OLED 4K Flat Curved Screen</h2>
+                <h2 class="card-title">Pipishell Full Motion TV Wall Mount for 26-74 inch TVs</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -218,13 +223,13 @@
         </article>
         <article class="product-card" id="p-neutrogena-hydro-boost-gel-cream-face-moisturizer-oil-free-facial-cream-with-hya">
             <div class="card-rank">#4</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#d8232a;--brand-size:10.2cqw"><span class="tile-brand">NEUTROGENA</span><span class="tile-emoji">💄</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Beauty & Personal Care</span>
                     <span class="card-heat">⚡ Trending</span>
                 </div>
-                <h2 class="card-title">Neutrogena Hydro Boost Gel Cream Face Moisturizer - Oil-Free Facial Cream with Hyaluronic Acid for Dry Skin - Lightweight, Non-Comedogenic Daily Hydrating Formula, 47mL</h2>
+                <h2 class="card-title">Neutrogena Hydro Boost Gel Cream Face Moisturizer</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -234,13 +239,13 @@
         </article>
         <article class="product-card" id="p-smart-watch-for-men-women-answer-make-call-1-85-smartwatch-fitness-watch-with-he">
             <div class="card-rank">#5</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#0b1220;--brand-size:17.0cqw"><span class="tile-brand">SMART WATCH</span><span class="tile-emoji">👕</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Clothing, Shoes & Jewelry</span>
                     <span class="card-heat">⚡ Trending</span>
                 </div>
-                <h2 class="card-title">Smart Watch for Men Women Answer/Make Call, 1.85" Smartwatch, Fitness Watch with Heart Rate Sleep Monitor, 140+ Sports Modes, IP68 Waterproof Step Counter Watch Compatible Android iOS(Black)</h2>
+                <h2 class="card-title">Smart Watch for Men Women Answer/Make Call</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -250,13 +255,13 @@
         </article>
         <article class="product-card" id="p-shapermint-wireless-bras-for-women-full-support-seamless-bralette-compression-sp">
             <div class="card-rank">#6</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#0b1220;--brand-size:10.2cqw"><span class="tile-brand">SHAPERMINT</span><span class="tile-emoji">👕</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Clothing, Shoes & Jewelry</span>
                     <span class="card-heat">⚡ Trending</span>
                 </div>
-                <h2 class="card-title">SHAPERMINT Wireless Bras for Women - Full Support Seamless Bralette, Compression Sports Bra, Wirefree Bra</h2>
+                <h2 class="card-title">SHAPERMINT Wireless Bras for Women</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -266,13 +271,13 @@
         </article>
         <article class="product-card" id="p-crz-yoga-secretsculpt-minor-leggings-25-no-butt-scrunch-still-flattering-glutes-">
             <div class="card-rank">#7</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#0b1220;--brand-size:17.0cqw"><span class="tile-brand">CRZ YOGA</span><span class="tile-emoji">👕</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Clothing, Shoes & Jewelry</span>
                     <span class="card-heat">⚡ Trending</span>
                 </div>
-                <h2 class="card-title">CRZ YOGA Secretsculpt Minor Leggings 25" | No butt scrunch still flattering glutes. Booty Lifting, Softretch, Ultimate Comfort, Next to Skin, Yoga, No Front Seam</h2>
+                <h2 class="card-title">CRZ YOGA Secretsculpt Minor Leggings 25&quot; | No butt scrunch still flattering glutes. Booty Lifting</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -282,13 +287,13 @@
         </article>
         <article class="product-card" id="p-candle-warmer-lamp-with-timer-and-dimmer-adjustable-height-candle-warmer-for-sce">
             <div class="card-rank">#8</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#ef6c2e;--brand-size:17.0cqw"><span class="tile-brand">CANDLE WARMER</span><span class="tile-emoji">🍳</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Home & Kitchen</span>
                     <span class="card-heat">⚡ Trending</span>
                 </div>
-                <h2 class="card-title">Candle Warmer Lamp with Timer and Dimmer Adjustable Height, Candle Warmer for Scented Jar Candles Home Decor Christmas</h2>
+                <h2 class="card-title">Candle Warmer Lamp with Timer and Dimmer Adjustable Height</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -298,13 +303,13 @@
         </article>
         <article class="product-card" id="p-jason-markk-repel-suede-protector-spray-waterproof-shoe-sneaker-spray-water-and-">
             <div class="card-rank">#9</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#0b1220;--brand-size:17.0cqw"><span class="tile-brand">JASON MARKK</span><span class="tile-emoji">👕</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Clothing, Shoes & Jewelry</span>
                     <span class="card-heat">⚡ Trending</span>
                 </div>
-                <h2 class="card-title">Jason Markk Repel Suede Protector Spray, Waterproof Shoe & Sneaker Spray | Water and stain repellent, sneaker waterproofing, non-aerosol, safe on leather, nubuck, canvas, knits and sheepskin boots</h2>
+                <h2 class="card-title">Jason Markk Repel Suede Protector Spray</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -314,13 +319,13 @@
         </article>
         <article class="product-card" id="p-grace-and-stella-eye-roller-with-cooling-metal-rollerball-under-eye-cream-for-da">
             <div class="card-rank">#10</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#d8232a;--brand-size:17.0cqw"><span class="tile-brand">GRACE AND STELLA</span><span class="tile-emoji">💄</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Beauty & Personal Care</span>
                     <span class="card-heat hot">🔥 Hot</span>
                 </div>
-                <h2 class="card-title">grace and stella Eye Roller with Cooling Metal Rollerball - Under Eye Cream for Dark Circles - With Caffeine and Ceramide - Travel Essentials - Vegan Skincare (15ml / 0.51floz)</h2>
+                <h2 class="card-title">grace and stella Eye Roller with Cooling Metal Rollerball</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -330,13 +335,13 @@
         </article>
         <article class="product-card" id="p-queen-size-4-piece-sheet-set-comfy-breathable-cooling-sheets-white-hotel-luxury-">
             <div class="card-rank">#11</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#ef6c2e;--brand-size:17.0cqw"><span class="tile-brand">SHEET SET</span><span class="tile-emoji">🍳</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Home & Kitchen</span>
                     <span class="card-heat hot">🔥 Hot</span>
                 </div>
-                <h2 class="card-title">Queen Size 4 Piece Sheet Set - Comfy Breathable & Cooling Sheets - White | Hotel Luxury Bed Sheets for Women & Men, Deep Pockets, Easy-Fit, Extra Soft and Wrinkle Free Sheets, Oeko-Tex Bed Sheet Set</h2>
+                <h2 class="card-title">Queen Size 4 Piece Sheet Set</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -346,13 +351,13 @@
         </article>
         <article class="product-card" id="p-e-l-f-cream-glide-lip-liner-creamy-high-pigment-that-merlot-tho-semi-matte-finis">
             <div class="card-rank">#12</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#d8232a;--brand-size:17.0cqw"><span class="tile-brand">E.L.F.</span><span class="tile-emoji">💄</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Beauty & Personal Care</span>
                     <span class="card-heat hot">🔥 Hot</span>
                 </div>
-                <h2 class="card-title">e.l.f. Cream Glide Lip Liner, Creamy High-Pigment, That Merlot Tho | Semi-Matte Finish, Creamy Application, Smooth Glide Lip Pencil, Defines & Shapes, Vegan & Cruelty-Free</h2>
+                <h2 class="card-title">e.l.f. Cream Glide Lip Liner</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -362,13 +367,13 @@
         </article>
         <article class="product-card" id="p-the-ordinary-niacinamide-10-zinc-1-smoothing-serum-for-blemish-prone-skin-30-ml">
             <div class="card-rank">#13</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#d8232a;--brand-size:12.8cqw"><span class="tile-brand">THE ORDINARY</span><span class="tile-emoji">💄</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Beauty & Personal Care</span>
                     <span class="card-heat">⚡ Trending</span>
                 </div>
-                <h2 class="card-title">The Ordinary Niacinamide 10% + Zinc 1%, Smoothing Serum for Blemish-Prone Skin, 30 ml</h2>
+                <h2 class="card-title">The Ordinary Niacinamide 10% + Zinc 1%</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -378,13 +383,13 @@
         </article>
         <article class="product-card" id="p-lyshin-silk-pillow-cases-with-hidden-zipper-champagne-standard-20-26-19-momme-mu">
             <div class="card-rank">#14</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#ef6c2e;--brand-size:17.0cqw"><span class="tile-brand">LYSHIN</span><span class="tile-emoji">🍳</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Home & Kitchen</span>
                     <span class="card-heat hot">🔥 Hot</span>
                 </div>
-                <h2 class="card-title">LYSHIN Silk Pillow Cases with Hidden Zipper, Champagne, Standard (20"×26") | 19 Momme Mulberry Silk Pillowcase for Skin and Hair, Anti-Acne, Hypoallergenic, Cooling, Beauty Sleep, Gifts for Women</h2>
+                <h2 class="card-title">LYSHIN Silk Pillow Cases with Hidden Zipper</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -394,13 +399,13 @@
         </article>
         <article class="product-card" id="p-amazon-fire-tv-stick-4k-plus-newest-model-streaming-device-hundreds-of-thousands">
             <div class="card-rank">#15</div>
-            <div class="card-image"><div class="card-image-fallback">📱</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#4f46e5;--brand-size:17.0cqw"><span class="tile-brand">AMAZON</span><span class="tile-emoji">📱</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Electronics</span>
                     <span class="card-heat hot">🔥 Hot</span>
                 </div>
-                <h2 class="card-title">Amazon Fire TV Stick 4K Plus (newest model), streaming device, hundreds of thousands of movies and TV episodes, supports Wi-Fi 6, watch free & live TV, find shows faster with Alexa+</h2>
+                <h2 class="card-title">Amazon Fire TV Stick 4K Plus (newest model)</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -410,13 +415,13 @@
         </article>
         <article class="product-card" id="p-anker-soundcore-q20i-hybrid-anc-headphones-40h-playtime-bluetooth-5-0-hi-res-aud">
             <div class="card-rank">#16</div>
-            <div class="card-image"><div class="card-image-fallback">📱</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#4f46e5;--brand-size:17.0cqw"><span class="tile-brand">ANKER Q20I</span><span class="tile-emoji">📱</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Electronics</span>
                     <span class="card-heat hot">🔥 Hot</span>
                 </div>
-                <h2 class="card-title">Anker soundcore Q20i Hybrid ANC Headphones, 40H Playtime, Bluetooth 5.0 | Hi-Res Audio, Big Bass, Custom EQ via App, Big Bass, Wireless Over-Ear Headphones for Travel (Black)</h2>
+                <h2 class="card-title">Anker soundcore Q20i Hybrid ANC Headphones</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -426,13 +431,13 @@
         </article>
         <article class="product-card" id="p-anker-soundcore-p20i-true-wireless-earbuds-30h-playtime-bluetooth-5-3-ipx5-water">
             <div class="card-rank">#17</div>
-            <div class="card-image"><div class="card-image-fallback">📱</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#4f46e5;--brand-size:17.0cqw"><span class="tile-brand">ANKER P20I</span><span class="tile-emoji">📱</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Electronics</span>
                     <span class="card-heat">⚡ Trending</span>
                 </div>
-                <h2 class="card-title">Anker soundcore P20i True Wireless Earbuds, 30H Playtime, Bluetooth 5.3 | IPX5 Water-Resistant, 10 mm Drivers with Rich Bass, Clear Calls with 2 Mics and AI, 22 Preset EQs, for Work and Gym (Black)</h2>
+                <h2 class="card-title">Anker soundcore P20i True Wireless Earbuds</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -442,13 +447,13 @@
         </article>
         <article class="product-card" id="p-la-roche-posay-cicaplast-baume-b5-multi-purpose-balm-for-dry-skin">
             <div class="card-rank">#18</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#d8232a;--brand-size:17.0cqw"><span class="tile-brand">LA ROCHE POSAY</span><span class="tile-emoji">💄</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Beauty & Personal Care</span>
                     <span class="card-heat">⚡ Trending</span>
                 </div>
-                <h2 class="card-title">La Roche Posay Cicaplast Baume B5, Multi-Purpose Balm for Dry Skin</h2>
+                <h2 class="card-title">La Roche Posay Cicaplast Baume B5</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -458,13 +463,13 @@
         </article>
         <article class="product-card" id="p-rockdove-men-s-original-two-tone-memory-foam-slipper-slip-on-indoor-outdoor-hous">
             <div class="card-rank">#19</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#0b1220;--brand-size:12.8cqw"><span class="tile-brand">ROCKDOVE</span><span class="tile-emoji">👕</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Clothing, Shoes & Jewelry</span>
                     <span class="card-heat hot">🔥 Hot</span>
                 </div>
-                <h2 class="card-title">RockDove Men's Original Two-Tone Memory Foam Slipper | Slip-on, Indoor/Outdoor, House Use, Non-Slip, Machine Washable, Lightweight, Skin-Friendly, Gift-Ready</h2>
+                <h2 class="card-title">RockDove Men&#x27;s Original Two-Tone Memory Foam Slipper | Slip-on</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -474,13 +479,13 @@
         </article>
         <article class="product-card" id="p-organika-canadian-made-electrolytes-powder-variety-pack-3-5g-x-21-packets-lemona">
             <div class="card-rank">#20</div>
-            <div class="card-image"><div class="card-image-fallback">🛒</div></div>
+            <div class="card-image"><div class="card-image-fallback" aria-hidden="true" style="--tile:#0f766e;--brand-size:12.8cqw"><span class="tile-brand">ORGANIKA</span><span class="tile-emoji">💊</span></div></div>
             <div class="card-body">
                 <div class="card-meta">
                     <span class="card-category">Health & Household</span>
                     <span class="card-heat hot">🔥 Hot</span>
                 </div>
-                <h2 class="card-title">Organika Canadian-Made Electrolytes Powder Variety Pack 3.5g x 21 packets | Lemonade, Raspberry & Pineapple Passionfruit | With Vitamin C & Prebiotic Fibre - Sugar-Free Hydration Drink Mix Variety Pack</h2>
+                <h2 class="card-title">Organika Canadian-Made Electrolytes Powder Variety Pack 3.5g x 21 packets | Lemonade</h2>
                 <div class="card-sources"><span class="source-tag">Amazon Ca</span></div>
             </div>
             <div class="card-actions">
@@ -542,8 +547,7 @@
       As an Amazon Associate, The Trend Marketplace earns from qualifying purchases.
       Links are affiliate links — shopping through them supports this channel at no extra cost to you.
       <br>
-      Photos via <a href="https://pexels.com" target="_blank" rel="noopener">Pexels</a>
-      &nbsp;·&nbsp; <a href="https://linktr.ee/thetrendmarketplace" target="_blank">All Links</a>
+      <a href="https://linktr.ee/thetrendmarketplace" target="_blank">All Links</a>
     </p>
     <p class="disclosure">
       Links on this page are affiliate links; we may earn a commission at no extra cost to you. #ad
